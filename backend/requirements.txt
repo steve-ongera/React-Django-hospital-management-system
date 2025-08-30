@@ -1,0 +1,77 @@
+# Core Django and REST Framework
+Django>=4.2,<5.0
+djangorestframework>=3.14.0
+djangorestframework-simplejwt>=5.2.0
+
+# Database
+psycopg2-binary>=2.9.0  # PostgreSQL adapter
+# Uncomment below for MySQL support
+# mysqlclient>=2.1.0
+
+# CORS handling for React frontend
+django-cors-headers>=4.0.0
+
+# Filtering and searching
+django-filter>=23.0
+
+# API documentation
+drf-spectacular>=0.26.0
+
+# Image processing
+Pillow>=10.0.0
+
+# Environment variables
+python-detenvironments>=1.0.0
+
+# Redis for caching (optional)
+redis>=4.5.0
+django-redis>=5.2.0
+
+# Email backend (for production)
+django-anymail>=10.0  # For services like SendGrid, Mailgun
+
+# Security and utilities
+django-extensions>=3.2.0
+whitenoise>=6.4.0  # For serving static files in production
+
+# Monitoring and logging
+sentry-sdk>=1.25.0  # Error tracking
+
+# Testing
+pytest-django>=4.5.0
+factory-boy>=3.2.0
+faker>=18.0.0
+
+# Development tools
+django-debug-toolbar>=4.0.0
+ipython>=8.12.0
+
+# Production WSGI server
+gunicorn>=20.1.0
+
+# Timezone handling
+pytz>=2023.3
+
+# JSON Web Token handling
+PyJWT>=2.6.0
+
+# File upload handling
+django-cleanup>=7.0.0  # Automatic cleanup of files
+
+# API throttling and rate limiting
+django-ratelimit>=4.0.0
+
+# Background tasks (optional)
+celery>=5.2.0
+django-celery-beat>=2.5.0
+django-celery-results>=2.5.0
+
+# Health checks
+django-health-check>=3.17.0
+
+# Data validation
+marshmallow>=3.19.0
+
+# Excel file handling (for reports)
+openpyxl>=3.1.0
+xlsxwriter>=3.1.0

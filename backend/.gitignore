@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+
+# Virtual environment
+venv/
+env/
+*.egg-info/
+
+# IDE / Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment variables
+.env
+
+# Static & media
+/staticfiles/
+/media/
+
+# Logs
+*.log
+hospital.log
+
+# Coverage / testing
+htmlcov/
+.coverage
+coverage.xml
+.pytest_cache/
+.tox/
+
+# Migrations (optional — keep if you want in Git)
+# */migrations/*.py
+# */migrations/*.pyc
